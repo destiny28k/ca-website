@@ -147,7 +147,7 @@ export function Footer() {
                 <Mail className="w-5 h-5 flex-shrink-0 mt-0.5" />
                 <a
                   href="mailto:nareshca44@gmail.com"
-                  className="text-secondary-foreground/70 hover:text-secondary-foreground transition-colors"
+                  className="min-w-0 break-all text-secondary-foreground/70 hover:text-secondary-foreground transition-colors"
                 >
                   nareshca44@gmail.com
                 </a>

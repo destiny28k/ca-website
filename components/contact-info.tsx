@@ -45,7 +45,7 @@ export function ContactInfo() {
             </div>
             <h3 className="text-xl font-bold mb-3">Call Us</h3>
             <p className="text-secondary-foreground/70 mb-6 text-sm">
-              Available Monday to Friday, 10 AM to 6 PM.
+              Available Monday to Saturday, 10 AM to 6:30 PM.
             </p>
             <div className="space-y-2">
               <a 
